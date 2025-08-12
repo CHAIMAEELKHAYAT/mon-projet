@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+  background: url(tutu.jpg)no-repeat left/cover;
+ font-family: Arial, sans-serif;
+}
+nav {
+  background: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+width: 100%;
+margin: 0;
+position: fixed;
+top: 0;}
+  
+  nav img {
+    width: 100px;
+    border-radius: 50%;
+    ;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav  li a {
+  color: #d10057;
+  text-decoration: none;
+  font-size: 20px;
+}
+nav li {
+   background-color: white;
+    width: 120px;
+    height: 70px;
+     align-content: center;
+     text-align: center;
+    border-radius: 30px;
+}
+ nav li a:hover{
+      color: white;
+}
+ nav li:hover{
+  background-color:  #583543; 
+  color: white;
+}
+main {
+  padding: 2em;
+}
+#programmeList h2{
+    text-align: center;
+    font-size: 40px;
+    color: #2b2525;
+    text-shadow: #f27cb1 3px 2px 10px;
+}
+#programmeList  {
+    background: linear-gradient(rgb(66, 66, 224),pink,violet);
+    padding: 50px ;
+    width: 70%;
+    margin: auto;
+    border-radius: 30px;
+    
+}
+input , textarea{
+    padding: 17px;
+    border: 0;
+    border-radius: 10px;
+    width: 95%;
+    margin: 10px 0px 10px 10px;
+    font-size: 20px;
+    
+}
+button{
+     padding: 17px;
+    border: 0;
+    border-radius: 10px;
+    width: 70%;
+    margin:10px 0px 10px 180px ;
+    font-size: 20px;
+    color: rgb(248, 248, 252);
+    background-color: rgb(41, 97, 217);
+}
+
+
+.competences span {
+  background: #eee;
+  padding: 3px 7px;
+  margin-right: 5px;
+  border-radius: 3px;
+}
+h1{
+    margin-top: 140px;
+    margin-left: 70px;
+    font-size:40px ;
+    color: #cd82a4;
+}
+.programme{
+  padding: 60 px;
+  background-color: #ee72e6;
+  width: 400px;
+  height: 400px;
+  border-radius: 40px;
+ 
+}
+.programme p{
+ background: #7881f9;
+padding: 30px;
+border-radius: 20px;
+}
+    footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}

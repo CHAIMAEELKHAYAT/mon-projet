@@ -1,0 +1,181 @@
+body {
+    margin: 0;
+  background: url(tutu.jpg)no-repeat left/cover;
+ font-family: Arial, sans-serif;
+}
+nav {
+  background: #333;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+width: 100%;
+margin: 0;
+position: fixed;
+top: 0;}
+  
+  nav img {
+    width: 100px;
+    border-radius: 50%;
+    ;
+}
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+nav  li a {
+  color: #d10057;
+  text-decoration: none;
+  font-size: 20px;
+}
+nav li {
+    
+   background-color: white;
+    width: 120px;
+    height: 70px;
+     align-content: center;
+     text-align: center;
+    border-radius: 30px;
+    
+   
+}
+ nav li a:hover{
+      color: white;
+}
+ nav li:hover{
+  background-color:  #583543; 
+  color: white;
+}
+.contact{
+margin: 130px 0px 0px 0px;
+display: flex;
+justify-content: space-between;
+gap: 50px;
+}
+.contact1{
+    
+    padding: 150px;
+  background: linear-gradient(to bottom,red, orange,gold,green);
+  box-shadow: #333 20px 20px 10px;
+border-radius: 70px 10px;}
+.contact1 h1{
+    font-size: 40px;
+   color: #f2ebeb;
+   text-shadow: #383336 10px 10px 10px;
+}
+.contact1 strong{
+    font-size: 24px;
+  color: black;
+}
+.contact1 p{
+    line-height: 33px;
+ color: #0d0c0c;
+ font-size: 20px;
+}
+.contact2{
+width: 50%;
+}
+.contact2 img{
+    width: 100%;
+    height: 610px;
+    border-radius: 10px 70px;
+}
+.card h2{
+    text-align: center;
+   font-size: 30px ;
+   color: #f2ebeb;
+   text-shadow: rgb(207, 245, 19) 10px 4px 10px;
+}
+.card{
+    width: 50%;
+    margin: 70px auto;
+    background-color: #333;
+    padding:80px ;
+    border-radius: 30px;
+    border: double rgb(208, 255, 0);
+    box-shadow: rgb(190, 224, 67) 3px 1px 18px 13px;
+}
+form{
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input, textarea {
+  padding: 12px;
+  font-size: 15px;
+  border: rgb(208, 255, 0) solid;
+  
+}
+ input::placeholder{
+    color: #d13800;
+}
+textarea::placeholder{
+    color: #d13800;
+}
+button {
+  padding: 20px;
+  font-size: 20px;
+  background-color: rgb(208, 255, 0);
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+    background-color:#d13800 ;
+}
+.map{
+    display: flex;
+    justify-content: space-between;
+    gap: 200px;
+}
+.map1{
+    width: 50%;
+    margin: 40px 10px 40px 0px;
+    padding: 20px 0px 40px 10px;
+    background-color: #333;
+    border-radius: 10px 70px;
+}
+.map1 h2{
+    font-size: 30px;
+    text-align: center;
+    color: #f7f4f4;
+    text-shadow: #c9f40a 5px 10px 7px;
+}
+.map2{
+    width:50% ;}
+    .map2 img{
+        width: 700px;
+        border-radius: 10px 100px;
+        margin-top: 60px;
+        margin-left: 20px;
+    
+    }
+    footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+@media screen and (max-width : 768px) { body{
+  font-size: 12px;
+}
+   nav{
+    flex-direction: column;
+   }
+   .contact{
+    display: flex;
+    flex-direction: column;
+
+   }
+   
+    
+}
+    
